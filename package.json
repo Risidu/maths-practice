@@ -1,0 +1,12 @@
+{
+  "name": "maths-practice-sl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free unlimited maths practice for Sri Lankan Grade 10 & 11 students, built from the national textbooks.",
+  "scripts": {
+    "build:index": "node scripts/build-index.mjs",
+    "test": "node scripts/build-index.mjs && node tests/run.mjs",
+    "start": "npx serve ."
+  }
+}
